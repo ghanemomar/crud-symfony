@@ -1,0 +1,9 @@
+{% extends 'base.html.twig' %} 
+{% block title %}edit eleve{% endblock %} 
+
+{% block body %} 
+ <div class="container-fluid">
+<h1 class="text-center my-5">Editer {{ student.name }}</h1>
+{{ form(form) }}
+</div>
+ {% endblock %}

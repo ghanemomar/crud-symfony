@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Student Details{% endblock %}
+
+{% block body %}
+ <div class="container-fluid">
+
+    <h1>Student Details</h1>
+
+    <table class="table">
+        <tr>
+            <th>Name</th>
+            <td>{{ student.name }}</td>
+        </tr>
+        <tr>
+            <th>ville</th>
+            <td>{{ student.ville }}</td>
+        </tr>
+        <tr>
+            <th>Age</th>
+            <td>{{ student.age }}</td>
+        </tr>
+    </table>
+
+    </div>
+{% endblock %}
